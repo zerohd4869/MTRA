@@ -12,7 +12,7 @@ MTRA is an information-theoretic multi-task representation learning framework th
 
 - **Data:** The preprocessed TweetEval and AffectEval datasets are provided in `data/`.
 - **Training:** Download [RoBERTa-base](https://huggingface.co/FacebookAI/roberta-base) to `ptms/roberta-base/`.
-- **Evaluation:** Download the trained [MTRA checkpoints](https://drive.google.com/file/d/16EM1bY2G8shKqtxUV-uAdrK0fgzmTlQZ/view?usp=sharing) and extract them into `checkpoints/mtra_tweeteval/` and `checkpoints/mtra_affecteval/`, respectively.
+- **Evaluation:** Download the trained [MTRA checkpoints](https://huggingface.co/zerohd4869/MTRA) to `checkpoints/`.
 
 ### 2. Install dependencies
 
